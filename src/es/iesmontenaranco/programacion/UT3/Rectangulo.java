@@ -36,6 +36,15 @@ public class Rectangulo {
         this(0,0, alto, ancho);
     }
 
+    // Constructor de copia
+    public Rectangulo(Rectangulo rect){
+        this.x = rect.x;
+        this.y = rect.y;
+        this.alto = rect.alto;
+        this.ancho = rect.ancho;
+    }
+
+
     /* ESTO NO SE PUEDE HACER
     public void run(){
         Rectangulo();

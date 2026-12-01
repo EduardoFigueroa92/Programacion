@@ -19,7 +19,7 @@ public class Teoria {
     * */
 
 
-    /* SINTAXIS de un método:
+    /* SINTAXIS de un metodo:
     [modificadores] <tipo> <nombreMetodo> ([<lista_parametros>])
     modificadores: public, private, protectec, ninguno | static, final
     * */
@@ -72,7 +72,21 @@ public class Teoria {
         - Sobrecarga de métodos: mismo nombre con distinto numero de parametros
         - Solo se puede llamar a un constructor desde otro constructor. No se puede llamar como si estuviesemos llamando a un metodo normal
 
+        Constructor de copia:
+        Es un constructor que iniciliza sus atributos con los atributos de otro objeto del mismo tipo que ya existe. Es decir, hace una copia de otro objeto.
+        Sobrecarga de métodos: Mismo nombre con distinto número y/o tipo de parámetros.
     * */
+
+
+    /* ----DECLARACIÓN Y CREACIÓN DE OBJETOS----
+        - Sintaxis: <tipo> numeroVariable = new <Constructor>([lista de parámetros]);
+
+    *
+    * */
+
+    //EJERCICIO
+    //Crear la clase Perro. Donde solo nos interesa trabajar con su nombre y su edad. Además, puede ladrar (mostrar mensaje)
+    //Los métodos se identifican con los verbos. Cuando lleven verbos, suele ser una pista de que ese es un  método
 
 
 

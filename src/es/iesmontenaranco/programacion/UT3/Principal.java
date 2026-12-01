@@ -40,6 +40,13 @@ public class Principal {
 
         Rectangulo rect1 = new Rectangulo();
         System.out.println(rect1.toString());
+        rect1.setX(10);
+        rect1.setY(8);
+        System.out.println(rect1.toString());
+        Rectangulo rect2 = new Rectangulo(rect1); //Creo rect2 con los mismos datos que rect1
+        System.out.println(rect2.toString());
+
+        Perro perro1 = new Perro;
 
     }
 
