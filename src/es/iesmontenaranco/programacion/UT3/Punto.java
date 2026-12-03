@@ -3,7 +3,7 @@ package es.iesmontenaranco.programacion.UT3;
 public class Punto { //Cabecera de la clase
     //Cuerpo de la clase
     //Atributos
-    private int x, y;
+   /* private int x, y;
     private final char CARDINALIDAD;
     public static int contadorPuntos; //Atributo de la clase
     private final float PI = 3.14f; //Declaracion e inicializacion del atributo final
@@ -65,7 +65,7 @@ public class Punto { //Cabecera de la clase
     public void establecerY(int vy){
         this.y = Constantes.Base_2;
     }
-
+*/
 
 
 }

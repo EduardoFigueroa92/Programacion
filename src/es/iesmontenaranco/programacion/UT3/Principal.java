@@ -19,13 +19,13 @@ public class Principal {
         p.run();
 
 
-        Punto p1 = new Punto(cardinalidad: 'N'); //Creo un objeto de tipo Punto
+        //Punto p1 = new Punto(cardinalidad: 'N'); //Creo un objeto de tipo Punto
         //p1.establecerX(vx: 2); //Le doy valor a la X del objeto p1
-        p1.establecerY(vy: 3); //Le doy valor ala Y del objeto p1
+        //p1.establecerY(vy: 3); //Le doy valor ala Y del objeto p1
         //Se muestra por pantalla el valor de x e y del objeto p1
-        System.out.println("El valor de X en el punto p1 es: " + p1.obtenerX());
-        System.out.println("El valor de Y en el punto p1 es: " + p1.obtenerY());
-        System.out.println(p1.toString());
+        //System.out.println("El valor de X en el punto p1 es: " + p1.obtenerX());
+        //System.out.println("El valor de Y en el punto p1 es: " + p1.obtenerY());
+        //System.out.println(p1.toString());
         //Crear un nuevo punto con valores (10,20) y mostrar su contenido
         /*Punto p2 = new Punto(cardinalidad: 'S');
         p2.establecerX(vx: 10);
@@ -46,7 +46,7 @@ public class Principal {
         Rectangulo rect2 = new Rectangulo(rect1); //Creo rect2 con los mismos datos que rect1
         System.out.println(rect2.toString());
 
-        Perro perro1 = new Perro;
+       // Perro perro1 = new Perro;
 
     }
 

@@ -21,5 +21,5 @@ public class Ejemplo {
         System.out.println(num);
     }
         //Sin embargo, desde un metodo que no sea estatico se puede acceder a un atributo/metodo que sea estatico
-        System.out.println(this.num);
+        //System.out.println(this.num);
 }

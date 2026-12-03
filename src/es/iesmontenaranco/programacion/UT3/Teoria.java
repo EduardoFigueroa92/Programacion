@@ -48,6 +48,7 @@ public class Teoria {
     *
     *
     * ----Tipos de metodos----
+    * Sobre carga de métodos: Cuando se llaman igual pero se diferencian en los parámetros que reciben
     *   - GET (Obtener, leer): Solo devuelve el valor de un atributo usando return y no reciben parametros. Tiene que existir uno por cada atributo. El nombre del metodo es 'get seguido del nombre del atributo con la incial en mayusculas'
     *   - SET (Establecer, modificar): Modifica el valor de un atributocon el valr proporcionado a traves del parametro de entrada. No devuelve ningun valor. No se pueden hacer de una constante
     *   - TOSTRING: Devuelve un String con la informacion completa del objeto (el valor de sus atributos) y no tiene parametros
@@ -65,7 +66,8 @@ public class Teoria {
 
 
     /* ----CONSTRUCTORES----
-        -Debe existir al menos el constructor por defecto
+        - Sirven para crear objetos e inicializar los atributos
+        - Debe existir al menos el constructor por defecto
         - Si existe otro constructor, OBLIGATORIAMENTE, debemos escribir el constructor por defecto
         - Sirven para crean los objetos y tienen que inicializan todos sus atributos
         - Desde un constructor para llamar a otro constructor, hay que hacerlo con this()
@@ -80,8 +82,47 @@ public class Teoria {
 
     /* ----DECLARACIÓN Y CREACIÓN DE OBJETOS----
         - Sintaxis: <tipo> numeroVariable = new <Constructor>([lista de parámetros]);
+        - Las clases en Java tienen como clase padre a Object, por lo que si no implementamos el metodo toString en nuestra clase, aplicaría el toString de Object,
+        que mostraría la direccion de memoria del objeto en lugar del valor de sus atributos.
+    * */
 
-    *
+    //Si se escribe en minúsculas es un tipo de dato primitivo. String es no primitivo porque empieza por una letra mayúscula, porque es una clase.
+
+    /* ----CLASES QUE SIRVEN PARA MANEJAR CADENAS DEE CARACTERES----
+        1.- Clase String: Tipo  de dato no primitivo ypertenece al paquete java.lang. Maneja cadenas de caracteres de tamaño y contenido fijos, que no se modifican a lo largo de la vida del programa.
+        Crear objetos de tipo String explicitamente:
+            - Llamando al constructor String y pasandole como parámetro el String. String(String str) -> Ej: String texto = new String("Hola mundo");
+             (Sería equivalente a poner: String texto = "Hola mundo";)
+            - Utilizando el constructor vacio. String() -> Ej: String texto = new String();
+             (Sería equivalente a poner: String texto = "";)
+        Para indicar que no apunta a ninguna estructura de datos conviene inicializarlo a null. Ej: String texto = null;
+
+        Métodos pricipales (de la clase String)
+        1.- int length() -> Devuelve el número de caracteres de la cadena
+        2.- char charAt(int posicion) -> Devuelve el caracter de la cadena en la posicion indicada en el parametro. Si se indica una posicion fuera de rango, genera un error.
+        La primera posicion de la cadena empieza en 0
+        3.- boolean equals(String str) -> Investiga si dos cadenas tienen los mismos caracteres y en el mismo orden. Si es así, devuelve true; sino false
+        4.- boolean equalsIgnoreCase(String str) -> Lo mismo que el equals, pero sin distinguir entre mayusculas y minusculas
+        5.- int compareTo(String str) -> Devuelve un entero menor de 0 si el String de referencia es menor (en orden alfabetico) que el String pasado por parámetro.
+        Devuelve 0 si son iguales. Y devuelve 0, si el String de refferencia es mayor que el String pasado por parámetro
+        6.- boolean startsWith(String str) -> Comprueba si el String de referencia comienza con los caracteres especificados en el parametro
+        7.- boolean StarsWith(String str, int indice) -> Comprueba si el String de referencia comienza con los caracteres especificados en el 1ª parametro, a partir
+        de una determinada posicion (indica en el 2ª parametro)
+        8.- boolean endsWith(String str) -> Comprueba si el String de referencia finaliza con los caracteres especificados en el parametro
+        9.- String substring(int comienzo) -> Devuelve el substring formado por los caracteres situados desde una posicion indicada por el parametro hasta ek final del String
+        10.- String substring(int comienzo, int fin) -> Devuelve el substring formado por los caracteres que van desde la posicion de inicio (parametro comienzo)
+        hasta lo que indiquemos -1, ambas incluidas
+        11.- int indexOf(String str) -> Devuelve la posicion en la que aparece por primera ves el String que se le pasa como parametro
+        12.- int indexOf(String str, int posicion) -> Devuelve la posicion en la que aparece por primera vez el String que se le pasa como parametro, comenzando la busqyeda a
+        partir de la posicion indicada en el segundo parametro
+
+
+
+
+
+
+        2.- Clase StringBuffer
+
     * */
 
     //EJERCICIO

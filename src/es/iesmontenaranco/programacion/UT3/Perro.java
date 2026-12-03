@@ -50,7 +50,7 @@ public class Perro {
     }
 
 
-    //Resto métodos
+    // Resto métodos
     //Hacer de una de las dos maneras que salen abajo, no las dos.
     public String ladrarFuera(){
         return this.nombre + " está ladrando: Guau, guau!";
