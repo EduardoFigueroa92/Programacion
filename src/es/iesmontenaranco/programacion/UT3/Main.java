@@ -26,6 +26,46 @@ public class Main {
             System.out.println(resultado + ": str y parámetro son iguales");
         }
 
+        String txt1 = new String("campusVirtual");
+        String txt2 = new String("campusVirtual");
+        System.out.println(txt1 == txt2);
+
+
+        txt1 = "campusVirtual"; // Creandolo con las dobles comillas directamente se almacena en el repositorio de cadenas en vez de memoria
+        txt2 = new String("campusVirtual");
+        System.out.println(txt1 == txt2);
+
+
+        txt1 = "campusVirtual";
+        txt2 = "campusVirtual";
+        System.out.println(txt1 == txt2);
+
+
+        txt1= "campusVirtual";
+        txt2 = txt1;
+        System.out.println(txt1 == txt2);
+
+
+        txt1 = "campus";
+        txt2 = "Virtual";
+        String txt3 = "campuesVirtual";
+        String result = txt1 + txt2;
+        System.out.println(txt3 == result);
+
+
+        txt1 = "campusVirtual";
+        txt2 = "campusVirtual";
+        System.out.println(txt1.toUpperCase() == txt2.toUpperCase());
+        /* Al llamar a un metodo de vuelve un nuevo String, por lo que crea un nuevo
+         String en memoria en vez de en el Repositorio de cadenas, por lo que es false*/
+
+
+
+
+
+
+
+
     }
 
 

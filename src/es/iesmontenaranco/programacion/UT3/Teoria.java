@@ -89,7 +89,7 @@ public class Teoria {
     //Si se escribe en minúsculas es un tipo de dato primitivo. String es no primitivo porque empieza por una letra mayúscula, porque es una clase.
 
     /* ----CLASES QUE SIRVEN PARA MANEJAR CADENAS DEE CARACTERES----
-        1.- Clase String: Tipo  de dato no primitivo ypertenece al paquete java.lang. Maneja cadenas de caracteres de tamaño y contenido fijos, que no se modifican a lo largo de la vida del programa.
+        1.- Clase String: Tipo  de dato no primitivo y pertenece al paquete java.lang. Maneja cadenas de caracteres de tamaño y contenido fijos, que no se modifican a lo largo de la vida del programa.
         Crear objetos de tipo String explicitamente:
             - Llamando al constructor String y pasandole como parámetro el String. String(String str) -> Ej: String texto = new String("Hola mundo");
              (Sería equivalente a poner: String texto = "Hola mundo";)
@@ -115,7 +115,25 @@ public class Teoria {
         11.- int indexOf(String str) -> Devuelve la posicion en la que aparece por primera ves el String que se le pasa como parametro
         12.- int indexOf(String str, int posicion) -> Devuelve la posicion en la que aparece por primera vez el String que se le pasa como parametro, comenzando la busqyeda a
         partir de la posicion indicada en el segundo parametro
+        13.- int indexOf(char caracter) -> Devuelve la posicion en la que aparece por primera vez el caracter que se le pasa como parametro
+        14.- int indexOf(char caracter, int comienzo )-> Devuelve la posicion en la que aparece por primera vez el caracter que se le pasa como parametro comenzando
+        la busqueda a partir de la posicion indicada en el segundo parametro
+        **Todos los metodos indexOf(), si el parametro que se le pasa (de tpo String o tipo char) no lo encuentra, devuelve -1**
+        15.- int lastIndexOf(char caracter) -> Devuelve la posicion en la que aparece por ultima vez el caracter pasado como parametro. comienza la busqueda desde el inicio del String
+        16.- int lastIndexOf(char caracter, int posicion) -> Devuelve la posicion en la que aparece por ultima vez el caracter pasado como parametro comenzando la busqueda
+        desde el inicio hasta la posicion indicada en el segundo parametro
+        17.- int lastIndexOf(String str) -> Devuelve la posicion en la que aparece po ultima vez el String pasado como parametro. Comienza la busqueda desde el inicio del String
+        18.- int lastIndexOf(String str, int posicion) -> Devuelve la posicion en la que aparece por ultima vez el String pasado como parametro,
+        comenzando la busqueda desde el inicio hasta la posicion indicada en el segundo parametro
+        19.- String toLowerCase() / String toUpperCase() -> Devuelve un nuevo String convirtiendo todos sus caracteres a minsuculas o mayusculas respectivamente
+        20.- String replace(char viejoCaracter, char nuevoCaracter) -> Cambia en el String de referencia el caracter especificado en el primer parametro por el especificado en el segundo parametro
+        21.- String trim() -> Devuelve un String pero sin los espacios en blanco ni al principio ni al final de la cadena. No elimina los espacios en blanco entre palabras
 
+        Convertir un tipo primitivo (int, long, double, char, boolean) a String
+            -  metodo estático (de la clase String) valueOf(<tipo primitivo> nombre_parametro)
+            Ej: int numero = 10;
+            String texto = String.valueOf(numero);
+            -  través de las clases envolventes de cada tipo primitivo
 
 
 
@@ -125,9 +143,24 @@ public class Teoria {
 
     * */
 
-    //EJERCICIO
-    //Crear la clase Perro. Donde solo nos interesa trabajar con su nombre y su edad. Además, puede ladrar (mostrar mensaje)
-    //Los métodos se identifican con los verbos. Cuando lleven verbos, suele ser una pista de que ese es un  método
+    /*EJERCICIO 1
+        - Crear la clase Perro. Donde solo nos interesa trabajar con su nombre y su edad. Además, puede ladrar (mostrar mensaje)
+        - Los métodos se identifican con los verbos. Cuando lleven verbos, suele ser una pista de que ese es un  método
+     */
+
+    /*EJERCICIO 2
+        - Crear clase OperacionesString con el metodo main, que realice las siguientes acciones:
+        - Pedir al usuario que introduzca una frase
+        - Guardarla en una variable que se llame frase
+        - Mostrarla por pantalla
+        - Mostrar la longitud de la frase introducida por el usuario
+        - Mostrar todos los caracteres de la frase en mayusculas
+        - Mostrar en pantalla si la frase original que escribimos es igual a otra cadena que vamos a pasarle como parámetro ("Hoy es Viernes")
+        - Mostrar por pantalla la posicion donde figura la primera aparicion del caracter 0
+        -  Mostrar por pantalla la subcadena de la frase tecleada cmprendida entre sus posiciones 1 y 3
+        - Mostrar por pantalla el texto resultante después de eliminar los espacios en blanco, por delante y detrás, que se pudiesen haber introducido.¿Cual crees que es la longiud de la cadena tras eliminar los espacios en blanco? Muestrala por pantalla
+        - Mostrar por pantalla el ultimo indice donde figure el texto "Mundo"
+     */
 
 
 
