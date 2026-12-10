@@ -130,10 +130,57 @@ public class Teoria {
         21.- String trim() -> Devuelve un String pero sin los espacios en blanco ni al principio ni al final de la cadena. No elimina los espacios en blanco entre palabras
 
         Convertir un tipo primitivo (int, long, double, char, boolean) a String
-            -  metodo estático (de la clase String) valueOf(<tipo primitivo> nombre_parametro)
+            1.-  Metodo estático (de la clase String) valueOf(<tipo primitivo> nombre_parametro)
             Ej: int numero = 10;
             String texto = String.valueOf(numero);
-            -  través de las clases envolventes de cada tipo primitivo
+            2.-  A través de las clases envolventes de cada tipo primitivo: <clase_envolvente.toString(<tipo_primitivo> nombre_parametro);>
+            Ej: int numero = 10;
+            String texto = Integer.toString(numero);
+                - int -> Integer
+                - long -> Long
+                - float -> Float
+                - double -> Double
+                - char -> Character
+                - boolean -> Boolean
+            Y se utiliza el metodo toString
+
+        Convertir un String a un tipo primitivo
+            1.- Metodo estatico de la clase envolvente: <clase_envolvente>.parseInt(String nombre_parametro);
+            Ej: String str = "10";
+                int numero = Integer.parseInt(str.trim());
+            2.- Utilizando los metodos <tipo_primitivo>Value() de cada clase envolvente:
+            Sintaxis: new <clase_envolvente>(String nombre_parametro).<tipo_primitivo>Value();
+            Ej: String str = "10";
+                double numero = new Double(str.trim()).doubleValue();
+
+       Concatenacion de String
+       - Utilizando el operador + o el metodo concat(String nobre_parametro);
+       Ej: String frase1 = "Hola";
+           String frase2 = "Don Pepito";
+           Strin frase_completa = frase1.concat(frase2)[concat(frase3)];
+
+       2.- Formateado de cadenas
+       - Se puede utilizar con el metodo estatico de la clase String, format, o con el metodo printf
+       - Nº decimal de precision simple. Se aplica a float y double -> %f:
+            float num = 10.5f;
+            String.format("Resultado = %f , num");
+            System.out.printf("Resultado = %f , num);
+      - Nº en notacion cientifica o decimal (lo más corto). Se aplica a float y double -> %g ó %G:
+      - Nº en notacion cientifica. Se aplica a float y double -> %e, %E
+      - Valor lógico o booleano. Se aplica a boolean -> %b , %B
+      - Cadena de caracteres. Se aplica a cualquier tipo de dato -> %s, %S
+      - Nº entero. Se aplica a numeros enteros -> %d
+      - Caracter. Se alica a numeros enteros y a tipo char -> %c
+      - Hexadecimal sin signo. Aplica a numeros enteros -> %x, %X
+      - Octal sin signo. Aplica a numeros enteros -> %o
+      - Imprimir el simbolo %. Aplica a calquier tipo de dato -> %%
+      - Ancho -> Indica el numero de caracteres que tendra la conversion. Si el dato ocupa menos caracteres que los indicados en el ancho -> rellena con espacios en blanco a la izquierda.
+      Sintaxis = % Ancho Conversion
+      Si el dato ocupa mñas caracteres que los indicados en el ancho -> ignora el ancho indicado.
+      - Precision -> Indica el tamaño de la parte decimal en numeros reales.
+      Sintaxis: % .Precision Conversion
+                % Ancho .Precision Conversion
+
 
 
 
@@ -145,7 +192,7 @@ public class Teoria {
 
     /*EJERCICIO 1
         - Crear la clase Perro. Donde solo nos interesa trabajar con su nombre y su edad. Además, puede ladrar (mostrar mensaje)
-        - Los métodos se identifican con los verbos. Cuando lleven verbos, suele ser una pista de que ese es un  método
+        - Los métodos se identifican con los verbos. Cuando lleven verbos, suele ser una pista de que ese es un  metodo
      */
 
     /*EJERCICIO 2
@@ -157,7 +204,7 @@ public class Teoria {
         - Mostrar todos los caracteres de la frase en mayusculas
         - Mostrar en pantalla si la frase original que escribimos es igual a otra cadena que vamos a pasarle como parámetro ("Hoy es Viernes")
         - Mostrar por pantalla la posicion donde figura la primera aparicion del caracter 0
-        -  Mostrar por pantalla la subcadena de la frase tecleada cmprendida entre sus posiciones 1 y 3
+        - Mostrar por pantalla la subcadena de la frase tecleada cmprendida entre sus posiciones 1 y 3
         - Mostrar por pantalla el texto resultante después de eliminar los espacios en blanco, por delante y detrás, que se pudiesen haber introducido.¿Cual crees que es la longiud de la cadena tras eliminar los espacios en blanco? Muestrala por pantalla
         - Mostrar por pantalla el ultimo indice donde figure el texto "Mundo"
      */
