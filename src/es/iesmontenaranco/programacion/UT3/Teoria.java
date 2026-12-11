@@ -170,7 +170,7 @@ public class Teoria {
       - Valor lógico o booleano. Se aplica a boolean -> %b , %B
       - Cadena de caracteres. Se aplica a cualquier tipo de dato -> %s, %S
       - Nº entero. Se aplica a numeros enteros -> %d
-      - Caracter. Se alica a numeros enteros y a tipo char -> %c
+      - Caracter. Se aplica a numeros enteros y a tipo char -> %c
       - Hexadecimal sin signo. Aplica a numeros enteros -> %x, %X
       - Octal sin signo. Aplica a numeros enteros -> %o
       - Imprimir el simbolo %. Aplica a calquier tipo de dato -> %%
@@ -181,12 +181,76 @@ public class Teoria {
       Sintaxis: % .Precision Conversion
                 % Ancho .Precision Conversion
 
+       - Banderas o flags:
+            - 0 -> Aplica a float, double y enteros. Hay que especificar el ancho, y los 'huecos' se rellenan con 0.
+            - + -> Aplica a float, duble y enteros. Imprime el signo +.
+
+       - Cuando queremos utilizar indices para indicar el argumento o parámetro, se pone el % indice$ Conversion. Esto se utiliza para no repetir el mismo parametro en la expresion del formato.
+       Se empieza en el indice 1, y hay que colocar los parametros en orden.
+       Ejercicio:
+       Datos: int num = 12, double numReal = 3.1417
+       Salida:
+            +12
+            +003,14
+
+        3.- Clase StringBuffer: Es mutable, dinámica. Permite mayor optimización de la memoria.
+            - longitud de la cadena: número de caracteres que tiene la cadena.
+            - capacidad: es el úmero total de caracteres que almacena sin necesidad de ampliar la memoria.
+            - El primer caracter se almacena en la posición 0.
+            - Constructores:
+                    - new StringBuffer(): la capacidad es de 16 cracteres. Su contenido se inicializa a "";
+                    - new StringBuffer(int n): el parámetro indica la capacidad inicial del StringBuffer. Su contenido se inicializa a "".
+                    - new StringBuffer(String s): el parametro indica la capacidad inicial, que será s.length() + 16 caracteres.
+                    Además, el contenido será la cadena que le pasamos como parámetro.
+            - Métodos:
+                    -int length(): devuelve el número de caracteres de la cadena.
+                    - int capacity(): devuelve el nº máximo de caracteres que puede contener la cadena.
+                    - void setLength(int tamanio): establece el tamaño que tendrá la cadena. Si el número es menor que el número
+                    de caracteres de la cadena, ésta se trunca.
+                    - void ensureCapacity(int num): reservar el espacio de memoria para almacenar los caracteres indicados en el parametro.
+                    Si la capacidad original es menor que la indicada en el parámetro, capacidad = num ó el doble de la capacidad original + 2;
+                    la mayor de ambas. En caso contrario mantiene la capacidad original.
+                    - char charAt(int pos): obtiene el caracter almacenado en la posicion indicada en el parametro.
+                    - void setCharAt(int pos, char c): modifica el caracter que está en la posicion indicada en el parametr, por el caracter indicado
+                    en el 2º parámetro.
+                    - StrinBuffer deleteCarAt(int pos): devuelve el StringBuffer original después de eliminar el caracter almacenado
+                    en la posicion indicada por el parametro. Además reduce su longitud.
+                    - int indexOf(String str): devuelve la posicion en la que aparece por primera vez la cadena que se le pasa como parametro.
+                    Comienza la búsqueda desde el principio de la cadena Si no la encuenta, devuelve -1.
+                    -int inderOf(String str, int posicion): devuelve la posicion en la que aparece por 1º vez la cadena que se le pasa
+                    como 1º parámetro. Comienza la búsquda a partir de la posición indicada en el 2º parámetro. Si no lo encuentra, devuelve -1.
+                    - int lastIndexOf(String str): devuelvw la posición en la que aparece por ultima vez la cadena que se le pasa como parámetro.
+                    Comienza la busqueda desde el principo de la cadena. Si no la encuentra, devuelve -1-
+                    - int lastIndexOf(String str, int posicion):devuelve la posicion en la que aparece por ultima vez la cadena que se le pasa
+                    como 1º parámetro. Comienza la búsqueda desde el principio hasta la posicion indicada en el 2º parámero. Si no lo encuntral devuelve -1.
+                    - Convertir un StringBuffer en String -> Utlizamos el método toString()
+                        -String toString(): devuelve el resultado de convertir un StringBuffer a String.
+                    - Concatenar cadenas:
+                        - String concat(String s): devuelve la cadena concatenando al final la cadena que se le pasa como parámetro. Sería
+                        equivalente a usar el +.
+                        - StringBuffer append(tipoDato a): convierte implícitamente a String el parámetro que recibe y lo anexa (añade al final) al StringBuffer.
+                        Si esta operacion hace que aumente su capacidad, el sistema asigna más memoria.
+                        - StrinngBuffer insert(int posicon, tipoDato a): convierte implicitamente el 2º parámetro a String, si es necesario, y lo inserta en la posicion indicada en el 1º parámetro.
+                        - StringBiffer reverse(): devuelve la cadena al revés.
+                        - StringBuffer delete(int inicio, int fin): elimina los caracteres desde inicio a(fin -1), incluidos ambos.
+                        - StringBuffer replace(int inicio, int fin, String str): Sustituye los caracteres desde inicio a (fin -1) por
+                        el String que se k pasa como 3º parámetro.
+                       - Strin subString(int i) : devuelve el String que está entre la posicion que se le indica en el arámetro, esta
+                       incluida, hasta el final de la cadena.
+                       - String substring(int nicio, int fin): devuelve el String que está entre la posición de inicio hasta la (fin -1), ambas incluidas.
+                            - Si el número de caracteres en la cadena es menor que el indicado en el parámetro de inicio se produce un error
+                            - Si el parámetro fin sobrepasa la longitud del StingBuffer se produce un error
 
 
 
 
 
-        2.- Clase StringBuffer
+
+
+
+
+
+
 
     * */
 

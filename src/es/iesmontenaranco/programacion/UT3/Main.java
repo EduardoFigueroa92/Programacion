@@ -97,25 +97,76 @@ public class Main {
         System.out.println("%5d \n", 10);
 
 
-        /*Ejercicio. Mostrar lo que aoarece abajo igual
+        /*Ejercicio. Mostrar lo que aparece abajo igual
         12345
            12*/
         System.out.println(String.format("%d \n%5d", 12345, 12));
 
+
+        /* Ejercicio
+        Datos: float precio = 4.2f;
+        Salida: 4,2004
+                   4,200 */
         float precio = 4.2f;
-        4,200
-           4,200
-        Salida: Producto: Lavadora; Unidades: 10; PRecio por unidad: 302,40€; total: 3024,00€
+        System.out.printf("%.3f\n%8.3f", precio, precio);
+        //Utilizando indices
+        System.out.printf("%1$.3f\n%1$8.3f", precio, precio);
 
 
+        /* Ejercicio
+        Datos: String prod = "Lavadora", int unid = 10, float precio_unitario = 302,4f
+        Salida: Producto: Lavadora; Unidades:10; Precio por unidad: 302,40€; Total: 3024,00 € */
+        String prod = "Lavadora";
+        int unid = 10;
+        float precio_unitario = 302.4f;
+        double precio_total = 3024.00;
+        System.out.printf("Producto: %s; Unidades: %d; Precio por unidad: %.2f €; Total: %.2f €", prod, unid, precio_unitario, (precio_unitario * unid));
 
 
+        /* Ejercicio
+        Salida: Color: rojo, Número: 1234567, Real: 3.14 */
+        System.out.printf("Color: %s, Número %d, Real: %.2f\n", "rojo", 1234567, 3.148);
 
 
+        /* Ejercicio
+        int i = 10;
+        int j = 20;
+        Salida 10 multiplicado por 20 (10 x 20) es 200*/
+        int i = 10;
+        int j = 20;
+        System.out.printf(String.format("%1$d multiplicado por %2$d (%1$d x %2$d) es %3$d", i, j, i*j));
+        // %D es para números enteros
 
 
+        /* Ejercicio
+       Datos: int num = 12, double numReal = 3.1417
+       Salida:
+            +12
+            +003,14 */
+        int numeroEntero = 12;
+        double numReal = 3.1417;
+        System.out.println(String.format("%+d", numeroEntero));
+        System.out.println(String.format("%+07.2f", numReal));
 
 
+        /* Ejercicio
+        - Crear un BufferString con longitud 20, crea otro con el texto "cadena de caracteres" y otro vacío.
+        - Modificar la longitud al sb2 con el valor 3 e imprimir sus datos
+        - Modificar la capacidad al sb1 con el valor 100 e imprimir sus datos*/
+
+        //Crear un bufferString con longitud 20 otro con texto y otro vacío
+        StringBuffer sb1 = new StringBuffer(20);
+        System.out.println("Longitud: " + sb1.length() + "; capacidad: " + sb1.capacity());
+        StringBuffer sb2 = new StringBuffer("cadena de caracteres");
+        System.out.println("Longitud: " + sb2.length() + "; capacidad: " + sb2.capacity());
+        StringBuffer sb3 = new StringBuffer();)
+        System.out.println("Longitud: " + sb3.length() + "; capacidad: " + sb3.capacity());
+        //Modificar la longitud al sb2 con el valor 3 e imprimir sus datos
+        sb2.setLength(3);
+        System.out.println("Longitud: " +sb2.length() + "; capacidad: " + sb2.capacity() + "; texto: " +sb2);
+        //Modificar la capacidad al sb1 con el alor 100 e imrpimir sus datos
+        sb1.ensureCapacity(30);
+        System.out.println("Longitud: " + sb1.length() + "; capacidad: " + sb1.capacity() + "; texto: " + sb1);
 
     }
 
