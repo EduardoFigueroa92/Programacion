@@ -223,14 +223,14 @@ public class Teoria {
                     Comienza la busqueda desde el principo de la cadena. Si no la encuentra, devuelve -1-
                     - int lastIndexOf(String str, int posicion):devuelve la posicion en la que aparece por ultima vez la cadena que se le pasa
                     como 1º parámetro. Comienza la búsqueda desde el principio hasta la posicion indicada en el 2º parámero. Si no lo encuntral devuelve -1.
-                    - Convertir un StringBuffer en String -> Utlizamos el método toString()
+                    - Convertir un StringBuffer en String -> Utlizamos el metodo toString()
                         -String toString(): devuelve el resultado de convertir un StringBuffer a String.
                     - Concatenar cadenas:
                         - String concat(String s): devuelve la cadena concatenando al final la cadena que se le pasa como parámetro. Sería
                         equivalente a usar el +.
                         - StringBuffer append(tipoDato a): convierte implícitamente a String el parámetro que recibe y lo anexa (añade al final) al StringBuffer.
                         Si esta operacion hace que aumente su capacidad, el sistema asigna más memoria.
-                        - StrinngBuffer insert(int posicon, tipoDato a): convierte implicitamente el 2º parámetro a String, si es necesario, y lo inserta en la posicion indicada en el 1º parámetro.
+                        - StringBuffer insert(int posicon, tipoDato a): convierte implicitamente el 2º parámetro a String, si es necesario, y lo inserta en la posicion indicada en el 1º parámetro.
                         - StringBiffer reverse(): devuelve la cadena al revés.
                         - StringBuffer delete(int inicio, int fin): elimina los caracteres desde inicio a(fin -1), incluidos ambos.
                         - StringBuffer replace(int inicio, int fin, String str): Sustituye los caracteres desde inicio a (fin -1) por
